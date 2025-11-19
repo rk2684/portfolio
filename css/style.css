@@ -12,6 +12,7 @@ body {
   margin: 0;
   padding: 0;
   line-height: 30px;
+  margin: 90px auto;
 }
 main {
   margin: 90px auto;
@@ -88,21 +89,20 @@ img {
 }
 /* ナビゲーションメニュー */
 header {
-  width: 960px;
+  max-width: 1000px;
   height: 100px;
   margin: 0 auto;
 }
 
 .global-nav {
   display: flex;
-  justify-content: center;
-  margin: 20px 0;
+  padding: 0;
 }
 
 .global-nav li {
   font-size: 20px;
   list-style: none;
-  margin: 20px 30px;
+  margin: 20px 60px 20px 0;
 
 }
 
@@ -119,7 +119,7 @@ header {
 .top p {
   font-family: 'Cormorant Garamond',
   serif;
-  font-size: 10rem;
+  font-size: 110px;
   font-weight: 200;
 }
 .top small{
