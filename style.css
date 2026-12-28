@@ -1,0 +1,558 @@
+/* すべてのページに適用 */
+@charset "UTF-8";
+
+html {
+  font-size: 16px;
+  font-family: 'Montserrat',
+  sans-serif;
+  font-family: 'Zen Kaku Gothic New',
+  sans-serif;
+}
+body {
+  margin: 0;
+  padding: 0;
+  line-height: 30px;
+  margin: 90px auto;
+}
+main {
+  margin: 90px auto;
+  max-width: 1000px;
+  clear: both;
+}
+* {
+  box-sizing: border-box;
+}
+
+h1{
+  font-size: 6.5rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 200;
+}
+img {
+  max-width: 100%;
+}
+.about,.section {
+  margin: 200px 0;
+}
+/* ページトップボタン */
+#page-top a {
+  background-color: gray;
+  bottom: 0;
+  color: #fff;
+  padding: 20px;
+  position: fixed;
+  right: 0;
+}
+/* ボタン */
+.btn {
+  margin: 30px 0;
+  text-align: center;
+}
+.border_btn02 {
+  display: inline-block;
+  width: 100%;
+  max-width: 350px; /* ボタン幅 */
+  position: relative;
+  padding: 1em 2em;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.border_btn02::before,
+.border_btn02::after {
+  position: absolute;
+  width: 100%;
+  height: 2px; /* 線幅 */
+  content: '';
+  -webkit-transition: all .3s;
+  transition: all .3s;
+  background: #a9a9a9; /* 線色 */
+}
+
+.border_btn02::before {
+  top: 0;
+  left: 0;
+}
+
+.border_btn02::after {
+  right: 0;
+  bottom: 0;
+}
+
+/* マウスオーバーした際のデザイン */
+.border_btn02:hover:before,
+.border_btn02:hover:after {
+  width: 0;
+
+}
+/* ナビゲーションメニュー */
+header {
+  max-width: 1000px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.global-nav {
+  display: flex;
+  padding: 0;
+}
+
+.global-nav li {
+  font-size: 20px;
+  list-style: none;
+  margin: 20px 60px 20px 0;
+
+}
+
+.global-nav li a:hover {
+  border-bottom: 2px solid #a9a9a9;
+  padding-bottom: 3px;
+  text-decoration: none;
+}
+
+/* index.html */
+#index {
+  margin: 0;
+}
+#index h1 {
+  margin: 210px 0 0 0;
+
+}
+.caption {
+  text-align: center;
+}
+.caption h2 {
+  padding-top: 30px;
+}
+.caption p {
+  padding: 20px;
+}
+.top {
+  margin: 250px 0;
+}
+.top p {
+  font-family: 'Cormorant Garamond',
+  serif;
+  font-size: 110px;
+  font-weight: 200;
+}
+.sub-title{
+  margin: 30px 30px 30px 10px;
+}
+
+
+/* About内 自己紹介 */
+.about img{
+
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  margin: 30px;
+}
+.about-text {
+  height: 300px;
+}
+.introduction {
+  display: flex;
+}
+.introduction p {
+  margin: 70px 0;
+}
+
+a {
+  color: #a9a9a9;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #696969;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* Works */
+.works-item,.warks-all-item{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 50px;
+}
+.item p {
+  margin: 0;
+}
+/* Contact */
+.contact-caption p {
+  padding: 20px 0 40px 0;
+}
+.mail {
+  font-size: 4.7rem;
+  margin: 0 auto;
+}
+.mail a:hover {
+  text-decoration: underline;
+}
+
+/* フッター */
+footer {
+
+  background-color: #000;
+  text-align: center;
+  color: #fff;
+  padding-top: 70px;
+  padding-bottom: 70px;
+
+}
+footer small {
+  font-size: 12px;
+}
+/* about.html */
+/* 経歴 */
+body * {
+  box-sizing: border-box;
+}
+dl {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+dl dt {
+  text-align: right;
+  width: 8.5em;
+  padding: 0.5em 1.0em 0.5em 0.5em;
+  position: relative;
+}
+dl dd {
+  width: calc(100% - 8.5em);
+  padding: 0.5em 2.0em 3.0em;
+  border-left: 2px solid #ccc;
+}
+dl dd h2{
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0 0 5px;
+}
+dl dd:last-child {
+  border: none;
+}
+/* できること */
+.design, .cording {
+  margin: 50px 0;
+}
+/* 強み */
+.st-section {
+  margin: 50px 0;
+}
+/* works */
+.mockup {
+  text-align: center;
+  margin: 30px 0;
+}
+/* カラーコード */
+.colors {
+  display: flex;
+  gap: 20px;
+}
+.color {
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  border-radius: 50%;
+  text-align: center;
+}
+/* works1 */
+.works1 .color1{
+  border: solid 1px #000;
+  background-color: #fff;
+}
+.works1 .color2 {
+  border: solid 1px #000;
+  background-color: #E5E5E5;
+}
+.works1 .color3 {
+  background-color: #434243;
+}
+/* works2 */
+.works2 .color1{
+  border: solid 1px #000;
+  background-color: #fff;
+}
+.works2 .color2 {
+  border: solid 1px #000;
+  background-color: #E7E7E6;
+}
+.works2 .color3 {
+  background-color: #32356D;
+}
+/* works3 */
+.works3 .color1{
+  border: solid 1px #000;
+  background-color: #fff;
+}
+.works3 .color2{
+  background-color: #231815;
+}
+/* works4 */
+.works4 .color1{
+  border: solid 1px #000;
+  background-color: #fff;
+}
+.works4 .color2{
+  background-color: #15183A;
+}
+.works4 img {
+  margin: 30px 0;
+}
+.works4-a4 img {
+  height: 500px;
+}
+.works4-a4 {
+  text-align: center;
+}
+/* works5 */
+.works5 .color1{
+  border: solid 1px #000;
+  background-color: #fff;
+}
+.works5 .color2{
+  border: solid 1px #000;
+  background-color: #DCDDDD;
+}
+.works5 .color3{
+  background-color: #231815;
+}
+/* works6 */
+.works6 .color1{
+  background-color: #1A2E6F;
+}
+.works6 .color2{
+  background-color: #D8D05C;
+}
+.works6 .color3{
+  background-color: #CA1C1D;
+}
+/* works7 */
+.works7 .color1{
+  background-image: url(../images/washi.jpg);
+}
+.works7 .color2{
+  background-color: #B74121;
+}
+.works7 .color3{
+  background-color: #C09E54;
+}
+/* works8 */
+.works8 .color1{
+  background-color: #B69D33;
+}
+.works8 .color2{
+  background-color: #000;
+}
+.works8 .color3{
+  border: solid 1px #000;
+  background-color: #fff;
+}
+/* works9 */
+.works9 .color1{
+  background-color: #F3EB33;
+}
+.works9 .color2{
+  background-color: #62B632;
+}
+.works9 .color3{
+  border: solid 1px #000;
+  background-color: #fff;
+}
+/* works10 */
+.works10 .color1{
+  background-color: #1D2B53;
+}
+.works10 .color2{
+  background-color: #E55927;
+}
+.works10 .color3{
+  border: solid 1px #000;
+  background-color: #fff;
+}
+/* works11 */
+.works11 .color1{
+  background-color: #F8D9E7;
+}
+.works11 .color2{
+  background-color: #E74385;
+}
+.works11 .color3{
+  background-color: #4CB2CA;
+}
+
+
+/* モバイル対応 */
+@media(max-width: 767px){
+  /* 共通部分 */
+  main {
+    padding: 0 4%;
+    margin: 0;
+  }
+  header {
+    width: 0;
+  }
+  h1{
+    font-size: 3rem;
+    margin: 0;
+  }
+  h2 {
+    font-size: 20px;
+  }
+
+  /* ハンバーガーメニュー */
+  .hamburger {
+    position: absolute;
+    right: 30px;
+    top: 40px;
+    width: 50px;
+    height: 40px;
+    cursor: pointer;
+    z-index: 300;
+  }
+
+  .hamburger__line {
+    position: absolute;
+    width: 40px;
+    height: 2px;
+    right: 0;
+    background-color: #000;
+    transition: all 0.5s;
+  }
+
+  .hamburger__line--1 {
+    top: 1px;
+  }
+
+  .hamburger__line--2 {
+    top: 15px;
+  }
+
+  .hamburger__line--3 {
+    top: 30px;
+  }
+
+  /*ハンバーガーがクリックされたら*/
+  .open .hamburger__line--1 {
+    transform: rotate(-45deg);
+    top: 11px;
+  }
+
+  .open .hamburger__line--2 {
+    opacity: 0;
+  }
+
+  .open .hamburger__line--3 {
+    transform: rotate(45deg);
+    top: 11px;
+  }
+
+  /*
+  sp-nav(ナビ)
+  =================================== */
+  .sp-nav {
+    position: fixed;
+    right: -100%;
+    /*ハンバーガーがクリックされる前はWindow右側に隠す*/
+    top: 0;
+    width: 70%;
+    /* 出てくるスライドメニューの幅 */
+    height: 100vh;
+    background-color: #fff;
+    transition: all 0.5s;
+    z-index: 200;
+    overflow-y: auto;
+    /* メニューが多くなったらスクロールできるように */
+  }
+
+  /*ハンバーガーがクリックされたら右からスライド*/
+  .open .sp-nav {
+    right: 0;
+  }
+
+  .sp-nav li {
+    list-style: none;
+    margin: 40px 0;
+  }
+
+  /*
+  black-bg(ハンバーガーメニュー解除用bg)
+  =================================== */
+  .black-bg {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 5;
+    background-color: #000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s;
+    cursor: pointer;
+    z-index: 100;
+  }
+
+  /*ハンバーガーメニューが開いたら表示*/
+  .open .black-bg {
+    opacity: 0.3;
+    visibility: visible;
+  }
+/* spではメニューバー非表示 */
+.global-nav {
+  display: none;
+}
+/* index.html */
+  .top p {
+    font-size: 6rem;
+    line-height: 100px;
+    margin: 0;
+  }
+  .introduction {
+    display: block;
+  }
+  .introduction img{
+    display: block;
+    margin: 0 auto;
+  }
+  .works-item {
+    display: block;
+  }
+  .item {
+    margin-bottom: 80px;
+  }
+  .mail a {
+    font-size: 30%;
+  }
+  /* about.html */
+  .section {
+    margin: 0;
+    padding: 0;
+  }
+  .section h1 {
+    margin: 0;
+    padding: 0;
+  }
+
+  dl dd {
+    width: 300px;
+  }
+  /* works-all.html */
+  #works {
+    margin: 0;
+  }
+}
+
+/* pcではハンバーガーメニュー非表示 */
+@media(min-width:768px){
+  #nav-wrapper {
+    display: none;
+  }
+}
