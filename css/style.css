@@ -175,6 +175,10 @@ a:hover {
   text-decoration: none;
 }
 
+.skills-item h2 {
+  margin-top: 80px;
+}
+
 /* Works */
 .works-item,.warks-all-item{
   display: grid;
@@ -244,7 +248,7 @@ dl dd:last-child {
 }
 /* 強み */
 .st-section {
-  margin: 50px 0;
+  margin: 80px 0;
 }
 /* works */
 .mockup {
@@ -547,6 +551,9 @@ dl dd:last-child {
   /* works-all.html */
   #works {
     margin: 0;
+  }
+  .warks-all-item {
+    display: block;
   }
 }
 
