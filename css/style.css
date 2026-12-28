@@ -31,7 +31,7 @@ h1{
 img {
   max-width: 100%;
 }
-.about,#works,.section {
+.about,.section {
   margin: 200px 0;
 }
 /* ページトップボタン */
@@ -113,8 +113,24 @@ header {
 }
 
 /* index.html */
+#index {
+  margin: 0;
+}
+#index h1 {
+  padding: 210px 0 0 0;
+
+}
 .caption {
   text-align: center;
+}
+.caption h2 {
+  padding-top: 30px;
+}
+.caption p {
+  padding: 20px;
+}
+.top {
+  margin: 250px 0;
 }
 .top p {
   font-family: 'Cormorant Garamond',
@@ -122,8 +138,8 @@ header {
   font-size: 110px;
   font-weight: 200;
 }
-.top small{
-  font-size: 20px;
+.sub-title{
+  margin: 30px 30px 30px 10px;
 }
 
 
@@ -160,7 +176,7 @@ a:hover {
 }
 
 /* Works */
-.works-item {
+.works-item,.warks-all-item{
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 50px;
@@ -169,6 +185,9 @@ a:hover {
   margin: 0;
 }
 /* Contact */
+.contact-caption p {
+  padding: 20px 0 40px 0;
+}
 .mail {
   font-size: 4.7rem;
   margin: 0 auto;
@@ -493,6 +512,8 @@ dl dd:last-child {
 /* index.html */
   .top p {
     font-size: 6rem;
+    line-height: 100px;
+    margin: 0;
   }
   .introduction {
     display: block;
@@ -513,7 +534,13 @@ dl dd:last-child {
   /* about.html */
   .section {
     margin: 0;
+    padding: 0;
   }
+  .section h1 {
+    margin: 0;
+    padding: 0;
+  }
+
   dl dd {
     width: 300px;
   }
